@@ -140,8 +140,7 @@ The Streamlit app (`app.py`) provides an interactive interface with:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Sinchana-m-b/Crop-recommendation-system-using-Machine-Learning.git
-cd Crop-recommendation-system-using-Machine-Learning
+git clone https://github.com/Rakshachikkalkar/Crop-Recommendation-Using-ML.git
 ```
 
 ### 2. Install Dependencies
